@@ -1,3 +1,2 @@
-# Forbidden Grand Prix
-Node.js 18+. Run `npm install` then `npm start`; open http://localhost:3000.
-Render: create Web Service from a GitHub repository containing these files at its root. Build command: npm install. Start command: npm start. Share the service URL and a common room code. First entrant is host. Rooms are held in memory; restart clears them. Up to 12 players per room. No accounts or persistent leaderboard. Solo testing is possible. Use a private room code; it is not authentication.
+# Forbidden Grand Prix 7
+Deploy as a Node web service: npm install; npm start. Upload all files at repository root. Same room code for players. Host can add bots, enable five-round championship, start races, mute or kick. Vote for track before start. Bonus button uses collected item. Camera toggles full circuit and fixed-angle close view. No first-person camera in this build. Chat and championship are in-memory, reset on server restart. No persistent profiles/shop or spectator mode. Test with two browsers before event.
